@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "model": "ancientbuilders:ancient_sentinel",
+  "textureSize": [128, 128],
+  "guardians": [
+    {"id":"stonebound","title":"Stonebound Sentinel","combatProfile":0,"silhouette":"crown","palette":["#343A4B","#171C2A","#687184","#9D82B8","#E1D1EF"],"texture":"ancient_sentinel_0","signature":"impact_guard"},
+    {"id":"cinder","title":"Cinder Warden","combatProfile":1,"silhouette":"ember_crest","palette":["#59352E","#251A20","#9A5546","#D17B4F","#F1C18A"],"texture":"ancient_sentinel_1","signature":"heat_pulse"},
+    {"id":"oracle","title":"Glass Oracle","combatProfile":2,"silhouette":"halo","palette":["#315263","#142A39","#5C93A6","#82D0D1","#D7F7E9"],"texture":"ancient_sentinel_2","signature":"binding_field"},
+    {"id":"verdant","title":"Verdant Bastion","combatProfile":3,"silhouette":"horns","palette":["#435542","#1B2B22","#78966C","#B6A35C","#DCE8B2"],"texture":"ancient_sentinel_3","signature":"disruption_wave"},
+    {"id":"astral","title":"Astral Regent","combatProfile":4,"silhouette":"ring","palette":["#4A426A","#211D3D","#8075AA","#C8A8D8","#F1E1FF"],"texture":"ancient_sentinel_4","signature":"draining_pulse"},
+    {"id":"echo","title":"Echo Colossus","combatProfile":5,"silhouette":"blades","palette":["#4C5158","#20252D","#858F9D","#C0C9D2","#F0F4F6"],"texture":"ancient_sentinel_5","signature":"stagger_pulse"}
+  ]
+}

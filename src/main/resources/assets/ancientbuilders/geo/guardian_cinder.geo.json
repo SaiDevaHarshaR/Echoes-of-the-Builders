@@ -1,0 +1,293 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ancientbuilders.guardian_cinder",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 3.5,
+        "visible_bounds_height": 4.0,
+        "visible_bounds_offset": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "name": "torso",
+          "parent": "root",
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6,
+                8,
+                -3
+              ],
+              "size": [
+                12,
+                15,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                10,
+                -3.5
+              ],
+              "size": [
+                16,
+                3,
+                7
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "core",
+          "parent": "torso",
+          "pivot": [
+            0,
+            0,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.5,
+                12,
+                -4
+              ],
+              "size": [
+                5,
+                5,
+                1
+              ],
+              "uv": [
+                40,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [
+            0,
+            26,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.5,
+                18,
+                -4
+              ],
+              "size": [
+                9,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "parent": "root",
+          "pivot": [
+            7,
+            20,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5,
+                8,
+                -2.5
+              ],
+              "size": [
+                5,
+                14,
+                5
+              ],
+              "uv": [
+                36,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_arm",
+          "parent": "root",
+          "pivot": [
+            -7,
+            20,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10,
+                8,
+                -2.5
+              ],
+              "size": [
+                5,
+                14,
+                5
+              ],
+              "uv": [
+                56,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "parent": "root",
+          "pivot": [
+            3,
+            3,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.5,
+                -9,
+                -2.5
+              ],
+              "size": [
+                5,
+                12,
+                5
+              ],
+              "uv": [
+                0,
+                42
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_leg",
+          "parent": "root",
+          "pivot": [
+            -3,
+            3,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.5,
+                -9,
+                -2.5
+              ],
+              "size": [
+                5,
+                12,
+                5
+              ],
+              "uv": [
+                20,
+                42
+              ]
+            }
+          ]
+        },
+        {
+          "name": "signature_silhouette",
+          "parent": "root",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                27,
+                -5
+              ],
+              "size": [
+                2,
+                7,
+                2
+              ],
+              "uv": [
+                80,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                28,
+                -4
+              ],
+              "size": [
+                4,
+                2,
+                2
+              ],
+              "uv": [
+                96,
+                0
+              ]
+            },
+            {
+              "origin": [
+                1,
+                28,
+                -4
+              ],
+              "size": [
+                4,
+                2,
+                2
+              ],
+              "uv": [
+                104,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

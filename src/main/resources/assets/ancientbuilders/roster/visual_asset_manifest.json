@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/generate_visual_assets.py",
+  "counts": {
+    "regularResidents": 16,
+    "namedResidents": 20,
+    "guardians": 6,
+    "textures": 49,
+    "itemTextures": 1,
+    "geometry": 45,
+    "animationFiles": 26,
+    "animationClips": 78
+  },
+  "assets": [
+    {
+      "path": "animations/guardian_astral.animation.json",
+      "bytes": 3546,
+      "sha256": "425adff9c17708083917ab48271213f9718f46584e14cb1d2eb036ea588a0e15"
+    },
+    {
+      "path": "animations/guardian_cinder.animation.json",
+      "bytes": 3546,
+      "sha256": "de976a80350f71d4c16fef2622a88c2974def5be029fb54974f29122c11424d3"
+    },
+    {
+      "path": "animations/guardian_echo.animation.json",
+      "bytes": 3540,
+      "sha256": "9b721b6fead1ac1be0bbf491658b5cdecd8291354561ce61f90acf54de121920"
+    },
+    {
+      "path": "animations/guardian_oracle.animation.json",
+      "bytes": 3546,
+      "sha256": "0878d1320f49d3ceb29aae276fb07d19808c9bc54fe074519af722f97d0a6010"
+    },
+    {
+      "path": "animations/guardian_stonebound.animation.json",
+      "bytes": 3558,
+      "sha256": "4fab6836a66ceed6585bb96945e39c3c447b8ab8cdeb204aebb4faaa0b3f3aa5"
+    },
+    {
+      "path": "animations/guardian_verdant.animation.json",
+      "bytes": 3549,
+      "sha256": "ebe19d42e52af84935db06f2bedb1a4c4bf24c91702ba62be8c0ee8fd61ef61a"
+    },
+    {
+      "path": "animations/named_ahi_budh_nya.animation.json",
+      "bytes": 4110,
+      "sha256": "4a9253c3b85b260b3717aa92314369488a5e36ede65ecfd734a327ec4438abd0"
+    },
+    {
+      "path": "animations/named_apam_napat.animation.json",
+      "bytes": 4105,
+      "sha256": "b68c6f6fa9e4242367247f8a375ec60c7adc928cc13f962202a2eabce6af8660"
+    },
+    {
+      "path": "animations/named_axel.animation.json",
+      "bytes": 4086,
+      "sha256": "8912c9cbc68aba3eb78281633a2f36ed928ddeddac1cc6728073b65bacb89f69"
+    },
+    {
+      "path": "animations/named_dreadlord.animation.json",
+      "bytes": 4101,
+      "sha256": "06529dff1cc1404e44eca90b3bb5feec48e0cd9d5084057ef674b527e307111d"
+    },
+    {
+      "path": "animations/named_ellegaard.animation.json",
+      "bytes": 4101,
+      "sha256": "49ef82a2ff7a4312a9f6a07f650515f45eedb2c947763fabbc218b396a94a711"
+    },
+    {
+      "path": "animations/named_entity_303.animation.json",
+      "bytes": 4104,
+      "sha256": "c81b80cbb6b2749dd09a4be3682c82a0879a4b9f32dcd0eb686fc19b4f9b9913"
+    },
+    {
+      "path": "animations/named_gabriel.animation.json",
+      "bytes": 4095,
+      "sha256": "fd534612040270b39d0cb8efcec8688013203365269e21e9d667cbd528c6b844"
+    },
+    {
+      "path": "animations/named_herobrine.animation.json",
+      "bytes": 4101,
+      "sha256": "1874ed6b572f0a5ce7678975b60cb21ecd80bd1f5431a50dea7b5491542af7fe"
+    },
+    {
+      "path": "animations/named_indra.animation.json",
+      "bytes": 4090,
+      "sha256": "43fe568e0106a1b8cbc4d8c11266cd998d71767469201bf43c27cc285074aa6d"
+    },
+    {
+      "path": "animations/named_ivor.animation.json",
+      "bytes": 4086,
+      "sha256": "4e04f23a921ef79c94d456eb3c4f62071e63e332dda654f2637d91be10911b93"
+    },
+    {
+      "path": "animations/named_jesse.animation.json",
+      "bytes": 4089,
+      "sha256": "b8f5366aa9033701aa0ff9c076d67d39b849c65ea6ba0392cf0d19f8e427299f"
+    },
+    {
+      "path": "animations/named_lukas.animation.json",
+      "bytes": 4090,
+      "sha256": "8a7dcb303facf3884f518fadeb3440fcf0d90d0b39633da57ffcaf262e54d499"
+    },
+    {
+      "path": "animations/named_magnus.animation.json",
+      "bytes": 4093,
+      "sha256": "244a69f5d65cfb4623eb89050eaace6883a138e3f6448bc318b3aea153d16f33"
+    },
+    {
+      "path": "animations/named_notch.animation.json",
+      "bytes": 4090,
+      "sha256": "ecf0738f2137014edb2191cd9b529a65313782c563ac8c83ea0b2adfda0989e5"
+    },
+    {
+      "path": "animations/named_olivia.animation.json",
+      "bytes": 4092,
+      "sha256": "3971a185ba51f3ce2d99707d65f4e1cd69a013253c7480f4bcf47e4871a2d5eb"
+    },
+    {
+      "path": "animations/named_petra.animation.json",
+      "bytes": 4090,
+      "sha256": "0470ff836ea402e0e3571e91ee18ef81ec9995774a909c362b8ec0f525baab32"
+    },
+    {
+      "path": "animations/named_pre_herobrine.animation.json",
+      "bytes": 4113,
+      "sha256": "b569d182bfc3b0cc2ca495ebbf6dd75035d58de16c765fcc738f8336bfa2bd1d"
+    },
+    {
+      "path": "animations/named_rbhus.animation.json",
+      "bytes": 4090,
+      "sha256": "59025b0aff153b5fd1978063b82e113457e2cb5c5f8b2eea831fb7f45d15376e"
+    },
+    {
+      "path": "animations/named_soren.animation.json",
+      "bytes": 4089,
+      "sha256": "6ac2fbacade1bbef53420277e49ae5fffac9ce268a01fb511ae26c76cadc98f1"
+    },
+    {
+      "path": "animations/named_trita_aptya.animation.json",
+      "bytes": 4107,
+      "sha256": "d3bb914b5a2053ec1ca5d890d6845f27ec00bd82e288ab7d889aa2b8b24cd7fe"
+    },
+    {
+      "path": "geo/ancient_builder.geo.json",
+      "bytes": 4111,
+      "sha256": "0cd1a3bd0a0bc7951efb33d4aeafecf95a1f90b61dacd8f07a5a8fc47dad3fe7"
+    },
+    {
+      "path": "geo/ancient_sentinel.geo.json",
+      "bytes": 4314,
+      "sha256": "3eb064743cc56719940fd31336ec0c18b13f55934c2181cb83fcb8c60d07d7ac"
+    },
+    {
+      "path": "geo/environment_props.geo.json",
+      "bytes": 2944,
+      "sha256": "ad87f958ecff59fd7e409a418e6e7080d452e7bf114b4484ead3b2c9ba89b357"
+    },
+    {
+      "path": "geo/guardian_astral.geo.json",
+      "bytes": 5133,
+      "sha256": "2cc6316cb61b385172cc5dc5bb4c2e7e0b662e6bf815071cffbdc815bd3a495b"
+    },
+    {
+      "path": "geo/guardian_cinder.geo.json",
+      "bytes": 5435,
+      "sha256": "90da326f1d417ae32818baf336ee4e102f6f5adb64e53ac0f308ca9232d6b4c9"
+    },
+    {
+      "path": "geo/guardian_echo.geo.json",
+      "bytes": 5131,
+      "sha256": "c3a0850c4c6800248ff0d70557d8cbf26a0fbcfa16fbcfe0dd168b37c2563dd3"
+    },
+    {
+      "path": "geo/guardian_oracle.geo.json",
+      "bytes": 5133,
+      "sha256": "823a610631e7997026905c1ebe2d894067a6bc8d7fc4248900bedba8ea5e34e1"
+    },
+    {
+      "path": "geo/guardian_stonebound.geo.json",
+      "bytes": 5136,
+      "sha256": "3b8599eb1a3ff02885d7dd852df4cd6ee32131f4674f3ff328c5a822151fc1c8"
+    },
+    {
+      "path": "geo/guardian_verdant.geo.json",
+      "bytes": 5131,
+      "sha256": "cb503d75a8d788133b5b6753db50569df7e774c67632676d0a98ad739b41f643"
+    },
+    {
+      "path": "geo/named_ahi_budh_nya.geo.json",
+      "bytes": 4927,
+      "sha256": "15aedb9aca5489784a47bf88ff783077daf7d63d39e5a2eac6de97d240c071c5"
+    },
+    {
+      "path": "geo/named_apam_napat.geo.json",
+      "bytes": 4925,
+      "sha256": "c044bc93b9f6dfb4ff41d24fe2803e6255bfb99edcde1dabf3baac6681d08c27"
+    },
+    {
+      "path": "geo/named_axel.geo.json",
+      "bytes": 4918,
+      "sha256": "2c27d6a5d9faece0c95a3e64f27f73141f6a3bc851398e8448e74481bd45ecad"
+    },
+    {
+      "path": "geo/named_dreadlord.geo.json",
+      "bytes": 4923,
+      "sha256": "71a899b42cd5a7c1d63bb6bec048cfef16829cdeb1bdcb3c66f69463ab1177e2"
+    },
+    {
+      "path": "geo/named_ellegaard.geo.json",
+      "bytes": 4923,
+      "sha256": "c00d83f372d5e24269460c71489c46401da9316b699518ccbf673cb687d40006"
+    },
+    {
+      "path": "geo/named_entity_303.geo.json",
+      "bytes": 4922,
+      "sha256": "7f9264fb3dd27081a0daab388ab43b2841b458238f6919cb36a2f865ab68b4a0"
+    },
+    {
+      "path": "geo/named_gabriel.geo.json",
+      "bytes": 4921,
+      "sha256": "59bd953ddd2d82a913a6d3b46b7ebb820d261c1bb15fb7141fc49f5ba1a74eae"
+    },
+    {
+      "path": "geo/named_herobrine.geo.json",
+      "bytes": 4922,
+      "sha256": "5c17751c5248850c5c59ac943d12a93ebc8db859d4d148b10863cbf454289e1c"
+    },
+    {
+      "path": "geo/named_indra.geo.json",
+      "bytes": 4922,
+      "sha256": "8edc99ad75416f409c8c3812b404d5f4e1aed7130d14ea4bb36519ea9cdc2f24"
+    },
+    {
+      "path": "geo/named_ivor.geo.json",
+      "bytes": 4918,
+      "sha256": "38b158e180da1e598fd33e8177ae725923396ae3e6bab15ce530bce95cf1092a"
+    },
+    {
+      "path": "geo/named_jesse.geo.json",
+      "bytes": 4919,
+      "sha256": "69570897fe2ffebfb886a482753682ee6a02066b091a275a2365a9c0fe7d7920"
+    },
+    {
+      "path": "geo/named_lukas.geo.json",
+      "bytes": 4919,
+      "sha256": "8f256da622ae0f703dbe24eaf65576c10e67d8a1c8dd8425fa00cb3ce65c89fd"
+    },
+    {
+      "path": "geo/named_magnus.geo.json",
+      "bytes": 4920,
+      "sha256": "1de394d36b3e78c3b949d3c37c4bf049696b60436a484a9e9241aeea3338ecd1"
+    },
+    {
+      "path": "geo/named_notch.geo.json",
+      "bytes": 4922,
+      "sha256": "ca4fccebd8f7f1e07d9db072e1d9d06290cdfb7720d0ab8d5996e7d9e37dc78e"
+    },
+    {
+      "path": "geo/named_olivia.geo.json",
+      "bytes": 4920,
+      "sha256": "6420ed4774d4ab635e77f57b3601eb771c3abf108e7817860216cb60d905188b"
+    },
+    {
+      "path": "geo/named_petra.geo.json",
+      "bytes": 4919,
+      "sha256": "adbda74660d1f40688c3c0f4eac670345d6904d66d7f790811b0b9b6abefe6f4"
+    },
+    {
+      "path": "geo/named_pre_herobrine.geo.json",
+      "bytes": 4927,
+      "sha256": "1024551a8f422115a39c64505b5c43e4a1d168d7525c4ef0a5fcd1897b294aa3"
+    },
+    {
+      "path": "geo/named_rbhus.geo.json",
+      "bytes": 4920,
+      "sha256": "86776e819772ba87c78509eb6438dea936c6d6dbdd5de1bee5b4facb422f9ee1"
+    },
+    {
+      "path": "geo/named_soren.geo.json",
+      "bytes": 4919,
+      "sha256": "2f90d6fd671af1233f4962341c39f0d4fd8d4772c39e5cfc1d6c812b4a1c08d6"
+    },
+    {
+      "path": "geo/named_trita_aptya.geo.json",
+      "bytes": 4926,
+      "sha256": "7ac77472a231c12d373b22fb47116f9e739a5f5c4fbba724bac083606bb12c8e"
+    },
+    {
+      "path": "geo/resident_archivist.geo.json",
+      "bytes": 4624,
+      "sha256": "dc7acf7a6f1924a05ae855a27c2061a4824c2c2ff66eeeb32fbce2da81876227"
+    },
+    {
+      "path": "geo/resident_artisan.geo.json",
+      "bytes": 4625,
+      "sha256": "c1db9d20338fafef5daa56013f5be5b478e4283b72dc90bcd8c1bea00136094e"
+    },
+    {
+      "path": "geo/resident_astronomer.geo.json",
+      "bytes": 4630,
+      "sha256": "8f10a2920508714fc15f2f5bca58003ea4dea2458db4b1242ea49c09da3c0fb1"
+    },
+    {
+      "path": "geo/resident_caretaker.geo.json",
+      "bytes": 4627,
+      "sha256": "4a94bb8fb10338fe5b9fc256d68677a178625fc873ff9dc89dca0d4fbe9d0de9"
+    },
+    {
+      "path": "geo/resident_cartographer.geo.json",
+      "bytes": 4628,
+      "sha256": "97cea9ec6759280dcaaca8b011e43d407675f52a557e3b45c3268cf916772151"
+    },
+    {
+      "path": "geo/resident_envoy.geo.json",
+      "bytes": 4623,
+      "sha256": "32cd4c1380bf664b00377990e5b1499e24e17ed9ebd46eb950dc74e87bd24d75"
+    },
+    {
+      "path": "geo/resident_farmer.geo.json",
+      "bytes": 4626,
+      "sha256": "f3acc510d6ad9475f438043d79489bd2de28e5e712c4afb5715c8aff128e0d15"
+    },
+    {
+      "path": "geo/resident_herbalist.geo.json",
+      "bytes": 4628,
+      "sha256": "e547549e40d0c51d6026971f071fb8f689c1fda2f7e4d62e593db0eb4d3d88f2"
+    },
+    {
+      "path": "geo/resident_mason.geo.json",
+      "bytes": 4927,
+      "sha256": "f63ee354d1f045294be9d2f5ba10e25e95c1d85a7fe36eb48aa2ec1d2061a451"
+    },
+    {
+      "path": "geo/resident_relic_keeper.geo.json",
+      "bytes": 4630,
+      "sha256": "4e28b90338d5f3c7c29276698bedb860195a161f7a82282323a7933073a87ae9"
+    },
+    {
+      "path": "geo/resident_scholar.geo.json",
+      "bytes": 4623,
+      "sha256": "a3422cf573be73822f971600bfa3686127816a0deba75f4b6de65c82ac554440"
+    },
+    {
+      "path": "geo/resident_scribe.geo.json",
+      "bytes": 4623,
+      "sha256": "de21ab9db7e7bec2f6b45f5e78ac57d3ab7d5b57c9e75e526a7f7c15f977aff4"
+    },
+    {
+      "path": "geo/resident_sentinel.geo.json",
+      "bytes": 4930,
+      "sha256": "37d118f840b15b2b890fa3f80c24ea00404f5ccc5c0e3ebc2c308f2aeb7f221f"
+    },
+    {
+      "path": "geo/resident_trader.geo.json",
+      "bytes": 4622,
+      "sha256": "b569a6dafcdba822d471cd583ac56919931ab620776ae41315611df8c2036f4a"
+    },
+    {
+      "path": "geo/resident_wayfinder.geo.json",
+      "bytes": 4628,
+      "sha256": "6ade152d704e81dca1944ff596383b2af71024e7c7d81ca696bd0ff8976c70f9"
+    },
+    {
+      "path": "geo/resident_weaver.geo.json",
+      "bytes": 4624,
+      "sha256": "a4b61e32d014313d3c1a3ba564c9283951a31d9e305dfe1ff47daff54f0e3dab"
+    },
+    {
+      "path": "textures/entity/airavata.png",
+      "bytes": 1274,
+      "sha256": "388444f2cd4b4c2ea6409d4a065803b04b5737f6960fe49150cff6be88593cfe"
+    },
+    {
+      "path": "textures/entity/ancient_builder.png",
+      "bytes": 1277,
+      "sha256": "c0d550ee5f3c083fb5c6187277d5933d53c90dd323b7383ed194353d418978cd"
+    },
+    {
+      "path": "textures/entity/ancient_builder_0.png",
+      "bytes": 1277,
+      "sha256": "c0d550ee5f3c083fb5c6187277d5933d53c90dd323b7383ed194353d418978cd"
+    },
+    {
+      "path": "textures/entity/ancient_builder_1.png",
+      "bytes": 1286,
+      "sha256": "77b17214933c75fddcd8c6b5e4fb3d1294ce299461f34ccb3f0b4248c698b8e7"
+    },
+    {
+      "path": "textures/entity/ancient_builder_2.png",
+      "bytes": 1281,
+      "sha256": "af6905b5a771c6425661710edcb8e636bf481665c5c98509a266a5d765b62229"
+    },
+    {
+      "path": "textures/entity/ancient_builder_3.png",
+      "bytes": 1300,
+      "sha256": "3b8417339e6beec15a5fc2e0e37362a5c7880fb59fbc6966b4840c59eae7de7e"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel.png",
+      "bytes": 1283,
+      "sha256": "8e300e28c4c7015a9c45fec135ee931f058ca26f57614b62ca85d75e8fe6928c"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_0.png",
+      "bytes": 3906,
+      "sha256": "503c34d4a66bef60f8900fac089c29d9aef69ec8d6ce25c65bb70705fe19a197"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_1.png",
+      "bytes": 3669,
+      "sha256": "0d93f5cc33b645184a583cbc74de41961f2bfba0602c3f06ff5af46fc873ba19"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_2.png",
+      "bytes": 3880,
+      "sha256": "c9f27ecbb792a3360ab2d2d52c0f07b326bbfea94437089adf005575ffe4de30"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_3.png",
+      "bytes": 3777,
+      "sha256": "9ba7e0f714bca049f0127f604e0274369ecde4909a3634ab0d4c19c4ce42df6d"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_4.png",
+      "bytes": 3802,
+      "sha256": "0db83a6f44803dc1397c60bc5c9059e872fba5a9ca9f9d389927f961c19c2be8"
+    },
+    {
+      "path": "textures/entity/ancient_sentinel_5.png",
+      "bytes": 3804,
+      "sha256": "a3396407ee77c1dae2d4ac85b9ebc2407e99ac7e597dd2a5361d34a0c1c0a34a"
+    },
+    {
+      "path": "textures/entity/builder_archivist.png",
+      "bytes": 981,
+      "sha256": "f9121522bda4895d71457a32e0510d626172856c924e2051195223beb32cf761"
+    },
+    {
+      "path": "textures/entity/builder_artisan.png",
+      "bytes": 1013,
+      "sha256": "b3e0321d001ffd7c2908486ebc16eaf3916c96747622755b39257a535df95049"
+    },
+    {
+      "path": "textures/entity/builder_astronomer.png",
+      "bytes": 1016,
+      "sha256": "56360518af9c05faa6455a7e55acc6bc1a3e03af8a8ef172ff23a8a46c71a135"
+    },
+    {
+      "path": "textures/entity/builder_caretaker.png",
+      "bytes": 1045,
+      "sha256": "3efd8395d237f59bcd26d9de7c40c6c55c966c18a6e7d7518636f375cf1fd901"
+    },
+    {
+      "path": "textures/entity/builder_cartographer.png",
+      "bytes": 1027,
+      "sha256": "8ed12617884b64c8e0821626115faafdea8ad0175c0c2816e8c30a9de8478ecb"
+    },
+    {
+      "path": "textures/entity/builder_envoy.png",
+      "bytes": 1014,
+      "sha256": "17e6bbe679ed0a342b0a47697c83ae9b67c603b7a0f356143b6b9ac756e3a8f3"
+    },
+    {
+      "path": "textures/entity/builder_farmer.png",
+      "bytes": 1012,
+      "sha256": "424d7adb93b3037cea63f58ade2c1547344369d01c7a42a7fe67e72970c3e848"
+    },
+    {
+      "path": "textures/entity/builder_herbalist.png",
+      "bytes": 1003,
+      "sha256": "d7c3e7cbf60f058ef92c46872ce5bdeb1bdf296564598d040610b8b4e61dadb8"
+    },
+    {
+      "path": "textures/entity/builder_mason.png",
+      "bytes": 1022,
+      "sha256": "9a323602f3ccf8e43f420441157f8e39c15aeaf84c30730bddfffeacfdfe6943"
+    },
+    {
+      "path": "textures/entity/builder_relic_keeper.png",
+      "bytes": 1021,
+      "sha256": "eb1a47fe1da05776fad7a7d990ab3664d000da9474a5482eab57b1140593991c"
+    },
+    {
+      "path": "textures/entity/builder_scholar.png",
+      "bytes": 999,
+      "sha256": "8c79d777901d7e5cfa396c4f76d7a03b77116985ba738ea3e9f3727f44c3d3b3"
+    },
+    {
+      "path": "textures/entity/builder_scribe.png",
+      "bytes": 996,
+      "sha256": "3575f118886a2c5a0f83395f4c79d37d8d1cff6b00cef63f58873de0777e562e"
+    },
+    {
+      "path": "textures/entity/builder_sentinel.png",
+      "bytes": 1037,
+      "sha256": "b98caf2951472a613a1b8b9ed6a2507dc59b1c9143dba0f8feb015810cac7a6a"
+    },
+    {
+      "path": "textures/entity/builder_trader.png",
+      "bytes": 1015,
+      "sha256": "ef779c407450577387b85913712622d95ae8d8f1965f1f579ffc5219f30ff2b7"
+    },
+    {
+      "path": "textures/entity/builder_wayfinder.png",
+      "bytes": 982,
+      "sha256": "40aa59d585bd0320b01c9205d08bb5fe112d48fd26d2dc3e41e642cc433c9d76"
+    },
+    {
+      "path": "textures/entity/builder_weaver.png",
+      "bytes": 1032,
+      "sha256": "f5f8de59fcf6964b22e327fc77d7d92ec51e7daa192f8e88812571514e681135"
+    },
+    {
+      "path": "textures/entity/special_ahi_budh_nya.png",
+      "bytes": 1038,
+      "sha256": "c9f6564aa7cdb1767c0c6f9c3cb1e7db53e897bb0e7a8ebd394eb1b425a86005"
+    },
+    {
+      "path": "textures/entity/special_apam_napat.png",
+      "bytes": 1018,
+      "sha256": "d453acfc7da3b0ce3a8aad8b79dfc2fb6c119f7f29135006a5050c7a543f9be7"
+    },
+    {
+      "path": "textures/entity/special_axel.png",
+      "bytes": 1003,
+      "sha256": "f97f31e394d428f5e55a5fca3bb234a2487122b81d21abc8fe6f24c59dd004f8"
+    },
+    {
+      "path": "textures/entity/special_dreadlord.png",
+      "bytes": 974,
+      "sha256": "85867470790ab7a44d48bdcfb096d7ad24645306a4107780d93de8bb20271bd9"
+    },
+    {
+      "path": "textures/entity/special_ellegaard.png",
+      "bytes": 1003,
+      "sha256": "7272e5702fe32452f66e1a989fd6935c42756fef17b54eb2358d04a7369d12e4"
+    },
+    {
+      "path": "textures/entity/special_entity_303.png",
+      "bytes": 1017,
+      "sha256": "49738f410dae18c30b36b6150a5b665ffc0a1fd68a3452fe985f0041b47fe70a"
+    },
+    {
+      "path": "textures/entity/special_gabriel.png",
+      "bytes": 984,
+      "sha256": "b3e3c4bf20c04b3d129babe5865df3411350d946b07635d9ac5add268073e9ff"
+    },
+    {
+      "path": "textures/entity/special_herobrine.png",
+      "bytes": 917,
+      "sha256": "a9e63bdfd1950c6dfb9d80e5aa8b863aa4eeddc8933760a6b293358f04117a9a"
+    },
+    {
+      "path": "textures/entity/special_indra.png",
+      "bytes": 1018,
+      "sha256": "091ff5a328ef23a7e3facf17ed983f795cfae6f04e687acb5463f208942b262c"
+    },
+    {
+      "path": "textures/entity/special_ivor.png",
+      "bytes": 982,
+      "sha256": "4908772a2a9e33c5e8a16a280c907bfa1c13d81991e2233cb42b419f7a54c573"
+    },
+    {
+      "path": "textures/entity/special_jesse.png",
+      "bytes": 1010,
+      "sha256": "8f226162fd305b7840bc0a3f9ee2fcf0356c7f0462af874d4691164c527d1edd"
+    },
+    {
+      "path": "textures/entity/special_lukas.png",
+      "bytes": 980,
+      "sha256": "7b4fd5ad3bf8d43f968f9c7eecd7012b76fca2c588b6443ca556ce99ce21c893"
+    },
+    {
+      "path": "textures/entity/special_magnus.png",
+      "bytes": 998,
+      "sha256": "9a773fab6d0abae1adc1c90a8068c05557ea8b40ea44015193053323c79f4e31"
+    },
+    {
+      "path": "textures/entity/special_notch.png",
+      "bytes": 1028,
+      "sha256": "cbdca95e67cd053f4853fe049ecf8a949198fd5786e298cbc504a788da4d7485"
+    },
+    {
+      "path": "textures/entity/special_olivia.png",
+      "bytes": 977,
+      "sha256": "151b3fc7a5ab670c4e69d715dd701d83167d5397ca8cbd2703ec0c729e201941"
+    },
+    {
+      "path": "textures/entity/special_petra.png",
+      "bytes": 991,
+      "sha256": "11f3b09e978bf5ce4c70e863cef73e2c84e4d46a44f513ef57f7cf391189098f"
+    },
+    {
+      "path": "textures/entity/special_pre_herobrine.png",
+      "bytes": 1000,
+      "sha256": "9d286a5ee3a1b094641c2d8added882fed4dbbed8d9866b86409a305c4e45396"
+    },
+    {
+      "path": "textures/entity/special_rbhus.png",
+      "bytes": 1009,
+      "sha256": "5848d0d9924e30434c5ce9bbbf4b7541eb3af21895e07f9ae77de197a88f44d6"
+    },
+    {
+      "path": "textures/entity/special_soren.png",
+      "bytes": 1023,
+      "sha256": "1406a41a7535fa2a2f0659544aa27caec7c9c68a9bfd8be246b0ea65ca7b9268"
+    },
+    {
+      "path": "textures/entity/special_trita_aptya.png",
+      "bytes": 1021,
+      "sha256": "ea0529926bafd4cdafed359a03d695b139d42b6df298aa431c35ef080d731722"
+    },
+    {
+      "path": "textures/item/vajra.png",
+      "bytes": 256,
+      "sha256": "e5ffd39fc11a73b320e50a87d2e4f691233164e56896158bca104ec70a3b9ee6"
+    }
+  ]
+}

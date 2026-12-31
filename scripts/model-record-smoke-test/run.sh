@@ -1,0 +1,65 @@
+#!/usr/bin/env sh
+set -eu
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)"
+OUT="$(mktemp -d)"
+trap 'rm -rf "$OUT"' EXIT
+javac -d "$OUT" \
+  "$ROOT/src/main/java/com/ancientbuilders/client/animation/AnimationKeyframeSampler.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/data/model/RelationshipRecord.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/data/model/BuilderMemoryRecord.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/data/model/AdventureJournalEntry.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/data/model/DiscoveryRecord.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderActivity.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderPersonality.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderOccupation.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/WorkOrderLegacyPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/ResidentProductionPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderRoutine.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderNeeds.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderSimulationBudget.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderIdentity.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/OffscreenDecisionPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/SettlementCaravanPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanRouteEventPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanRouteGeometry.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanTerrainRoutePlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanRoutePlanPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanTerrainSafetyPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/CaravanTerrainTraversalPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/StockpileSnapshotPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/StockpileAuditClockPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/StockpileTransactionJournalPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/PhysicalCargoManifestPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/PhysicalCargoShipmentPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/PhysicalCargoDestinationPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/InventoryMutationJournalPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/society/BoundedRecordCapacityPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/SettlementCrisisPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/SettlementInfrastructureMetrics.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/civilization/SettlementInfrastructureLayout.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/BuilderAlignment.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/SpecialBuilderCharacter.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/SpecialBuilderAlignmentResolver.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/simulation/SpecialBuilderProfileCatalog.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/story/FinalWarPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/story/WarFactionCatalog.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/ai/OfflineDialogue.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/ai/ProviderCircuitBreaker.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/ai/CustomEndpointPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/dialogue/MemoryImportance.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/dialogue/DialogueMemorySelector.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/dialogue/MemoryRetentionPolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/dialogue/DialogueRequestGate.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/family/HouseholdLifeEventPlanner.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/entity/WorksiteReservationRegistry.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/society/SocietyTuning.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/society/BuilderRescuePolicy.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/society/SocietyRules.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/puzzle/RuneSequence.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/boss/BossCombatProfile.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/quest/QuestEventType.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/quest/QuestObjective.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/quest/QuestDefinition.java" \
+  "$ROOT/src/main/java/com/ancientbuilders/quest/QuestCatalog.java" \
+  "$ROOT/scripts/model-record-smoke-test/ModelRecordSmokeTest.java"
+java -cp "$OUT" ModelRecordSmokeTest

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "ancientbuilders:civilization_site_nether",
+  "step": "surface_structures"
+}

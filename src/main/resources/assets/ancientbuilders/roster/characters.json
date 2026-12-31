@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "model": "ancientbuilders:builder",
+  "textureSize": [
+    64,
+    64
+  ],
+  "regularResidents": [
+    {
+      "id": "archivist",
+      "title": "Archivist",
+      "occupation": "lore_keeper",
+      "palette": [
+        "#263C45",
+        "#15262F",
+        "#6C9291",
+        "#C3A36A",
+        "#E8DAB8"
+      ],
+      "ornament": "satchel",
+      "texture": "builder_archivist"
+    },
+    {
+      "id": "wayfinder",
+      "title": "Wayfinder",
+      "occupation": "scout",
+      "palette": [
+        "#3D5549",
+        "#1A3028",
+        "#83A184",
+        "#D2B56C",
+        "#F0DEAC"
+      ],
+      "ornament": "banner",
+      "texture": "builder_wayfinder"
+    },
+    {
+      "id": "mason",
+      "title": "Mason",
+      "occupation": "builder",
+      "palette": [
+        "#555B5E",
+        "#282F35",
+        "#9DA6A5",
+        "#B48B56",
+        "#E1D0A9"
+      ],
+      "ornament": "mantle",
+      "texture": "builder_mason"
+    },
+    {
+      "id": "cartographer",
+      "title": "Cartographer",
+      "occupation": "explorer",
+      "palette": [
+        "#3D4563",
+        "#20283F",
+        "#8496B4",
+        "#C99F60",
+        "#E8D6B0"
+      ],
+      "ornament": "rune",
+      "texture": "builder_cartographer"
+    },
+    {
+      "id": "herbalist",
+      "title": "Herbalist",
+      "occupation": "healer",
+      "palette": [
+        "#405C48",
+        "#1D3628",
+        "#8AA879",
+        "#C49F5D",
+        "#E6D7A9"
+      ],
+      "ornament": "satchel",
+      "texture": "builder_herbalist"
+    },
+    {
+      "id": "sentinel",
+      "title": "Sentinel",
+      "occupation": "guardian",
+      "palette": [
+        "#424A5C",
+        "#202638",
+        "#77889E",
+        "#C5A65E",
+        "#E4D7B6"
+      ],
+      "ornament": "mantle",
+      "texture": "builder_sentinel"
+    },
+    {
+      "id": "artisan",
+      "title": "Artisan",
+      "occupation": "craftsperson",
+      "palette": [
+        "#644C42",
+        "#30241F",
+        "#A47E65",
+        "#D39D56",
+        "#ECD9B4"
+      ],
+      "ornament": "rune",
+      "texture": "builder_artisan"
+    },
+    {
+      "id": "envoy",
+      "title": "Envoy",
+      "occupation": "diplomat",
+      "palette": [
+        "#4C415E",
+        "#282137",
+        "#9881AE",
+        "#D1B06A",
+        "#F0E3C5"
+      ],
+      "ornament": "banner",
+      "texture": "builder_envoy"
+    },
+    {
+      "id": "scribe",
+      "title": "Scribe",
+      "occupation": "scholar",
+      "palette": [
+        "#4E5367",
+        "#262A3D",
+        "#9AA3B8",
+        "#BFA16B",
+        "#E8DDBB"
+      ],
+      "ornament": "satchel",
+      "texture": "builder_scribe"
+    },
+    {
+      "id": "relic_keeper",
+      "title": "Relic Keeper",
+      "occupation": "relic_keeper",
+      "palette": [
+        "#514C3D",
+        "#29271F",
+        "#9B8C67",
+        "#D0B15A",
+        "#F0E2B4"
+      ],
+      "ornament": "rune",
+      "texture": "builder_relic_keeper"
+    },
+    {
+      "id": "farmer",
+      "title": "Farmer",
+      "occupation": "farmer",
+      "palette": [
+        "#566045",
+        "#2A3625",
+        "#9BA878",
+        "#BD9555",
+        "#E9D9AB"
+      ],
+      "ornament": "satchel",
+      "texture": "builder_farmer"
+    },
+    {
+      "id": "weaver",
+      "title": "Weaver",
+      "occupation": "artisan",
+      "palette": [
+        "#5E405B",
+        "#2C2035",
+        "#A77AA2",
+        "#D3A35F",
+        "#F1DDBC"
+      ],
+      "ornament": "banner",
+      "texture": "builder_weaver"
+    },
+    {
+      "id": "astronomer",
+      "title": "Astronomer",
+      "occupation": "observer",
+      "palette": [
+        "#303D66",
+        "#171F3B",
+        "#687DAF",
+        "#CEB56E",
+        "#E7E5D2"
+      ],
+      "ornament": "rune",
+      "texture": "builder_astronomer"
+    },
+    {
+      "id": "trader",
+      "title": "Trader",
+      "occupation": "merchant",
+      "palette": [
+        "#66503D",
+        "#31271F",
+        "#A88761",
+        "#D2B05F",
+        "#EDE0C0"
+      ],
+      "ornament": "satchel",
+      "texture": "builder_trader"
+    },
+    {
+      "id": "caretaker",
+      "title": "Caretaker",
+      "occupation": "caretaker",
+      "palette": [
+        "#40585C",
+        "#1E3035",
+        "#80A3A0",
+        "#C7A36B",
+        "#E9DDC1"
+      ],
+      "ornament": "mantle",
+      "texture": "builder_caretaker"
+    },
+    {
+      "id": "scholar",
+      "title": "Scholar",
+      "occupation": "researcher",
+      "palette": [
+        "#50495F",
+        "#262337",
+        "#9285A8",
+        "#C5A567",
+        "#EEE0C1"
+      ],
+      "ornament": "banner",
+      "texture": "builder_scholar"
+    }
+  ],
+  "namedResidents": [
+    {
+      "id": "herobrine",
+      "title": "Herobrine",
+      "alignment": "choice_dependent",
+      "palette": [
+        "#E7E4D9",
+        "#C7C5BD",
+        "#FFFFFF",
+        "#D7D3C5",
+        "#F7F5EB"
+      ],
+      "texture": "special_herobrine",
+      "silhouette": "hooded_robes"
+    },
+    {
+      "id": "notch",
+      "title": "Notch",
+      "alignment": "benevolent",
+      "palette": [
+        "#76562F",
+        "#362819",
+        "#B58A53",
+        "#E4C16D",
+        "#FFF0C4"
+      ],
+      "texture": "special_notch",
+      "silhouette": "regal_mantle"
+    },
+    {
+      "id": "entity_303",
+      "title": "Entity 303",
+      "alignment": "choice_dependent",
+      "palette": [
+        "#7F242B",
+        "#32151D",
+        "#B43D45",
+        "#E36C64",
+        "#F7B2A0"
+      ],
+      "texture": "special_entity_303",
+      "silhouette": "horned_hood"
+    },
+    {
+      "id": "pre_herobrine",
+      "title": "Pre-Herobrine",
+      "alignment": "benevolent",
+      "palette": [
+        "#344C58",
+        "#182A36",
+        "#7897A1",
+        "#C6B67D",
+        "#E8DDC0"
+      ],
+      "texture": "special_pre_herobrine",
+      "silhouette": "veiled_guardian"
+    },
+    {
+      "id": "indra",
+      "title": "Indra",
+      "alignment": "divine",
+      "palette": [
+        "#D8C48A",
+        "#6A502B",
+        "#F0D77B",
+        "#B88A37",
+        "#FFF1B8"
+      ],
+      "texture": "special_indra",
+      "silhouette": "celestial_crown"
+    },
+    {
+      "id": "dreadlord",
+      "title": "Dreadlord",
+      "alignment": "honour_bound",
+      "palette": [
+        "#302A42",
+        "#100D1C",
+        "#60415F",
+        "#9A2F43",
+        "#DB8790"
+      ],
+      "texture": "special_dreadlord",
+      "silhouette": "dark_warlord"
+    },
+    {
+      "id": "jesse",
+      "title": "Jesse",
+      "alignment": "benevolent",
+      "palette": [
+        "#5B3E2E",
+        "#2C1C18",
+        "#8D6045",
+        "#477A9A",
+        "#D7B58A"
+      ],
+      "texture": "special_jesse",
+      "silhouette": "adventurer"
+    },
+    {
+      "id": "petra",
+      "title": "Petra",
+      "alignment": "benevolent",
+      "palette": [
+        "#743C33",
+        "#321E1D",
+        "#B16C4F",
+        "#C69A5D",
+        "#E8CBA0"
+      ],
+      "texture": "special_petra",
+      "silhouette": "adventurer"
+    },
+    {
+      "id": "olivia",
+      "title": "Olivia",
+      "alignment": "benevolent",
+      "palette": [
+        "#4D405F",
+        "#211D31",
+        "#8C79A4",
+        "#C99B55",
+        "#E3D2B4"
+      ],
+      "texture": "special_olivia",
+      "silhouette": "scholar"
+    },
+    {
+      "id": "axel",
+      "title": "Axel",
+      "alignment": "benevolent",
+      "palette": [
+        "#8A4C2B",
+        "#392219",
+        "#B66F3F",
+        "#C7A35A",
+        "#E4C99A"
+      ],
+      "texture": "special_axel",
+      "silhouette": "adventurer"
+    },
+    {
+      "id": "lukas",
+      "title": "Lukas",
+      "alignment": "benevolent",
+      "palette": [
+        "#52677C",
+        "#202D3A",
+        "#8BA1B4",
+        "#C1A36F",
+        "#E8DCC5"
+      ],
+      "texture": "special_lukas",
+      "silhouette": "traveller"
+    },
+    {
+      "id": "gabriel",
+      "title": "Gabriel",
+      "alignment": "benevolent",
+      "palette": [
+        "#465A78",
+        "#1F2B40",
+        "#8299B8",
+        "#C2A56B",
+        "#E8D9B8"
+      ],
+      "texture": "special_gabriel",
+      "silhouette": "warrior"
+    },
+    {
+      "id": "ellegaard",
+      "title": "Ellegaard",
+      "alignment": "benevolent",
+      "palette": [
+        "#4D6A51",
+        "#1D3026",
+        "#87A77C",
+        "#D0A65B",
+        "#E8E0BF"
+      ],
+      "texture": "special_ellegaard",
+      "silhouette": "engineer"
+    },
+    {
+      "id": "magnus",
+      "title": "Magnus",
+      "alignment": "benevolent",
+      "palette": [
+        "#6F3337",
+        "#2B171F",
+        "#A9584F",
+        "#D3A04F",
+        "#E7D0A1"
+      ],
+      "texture": "special_magnus",
+      "silhouette": "rogue"
+    },
+    {
+      "id": "soren",
+      "title": "Soren",
+      "alignment": "benevolent",
+      "palette": [
+        "#554A70",
+        "#241F36",
+        "#9689AD",
+        "#C8A86B",
+        "#E9DFC7"
+      ],
+      "texture": "special_soren",
+      "silhouette": "architect"
+    },
+    {
+      "id": "ivor",
+      "title": "Ivor",
+      "alignment": "benevolent",
+      "palette": [
+        "#5A6245",
+        "#252D20",
+        "#89936B",
+        "#B98B55",
+        "#E4D5B3"
+      ],
+      "texture": "special_ivor",
+      "silhouette": "alchemist"
+    },
+    {
+      "id": "apam_napat",
+      "title": "Apām Napāt",
+      "alignment": "divine",
+      "palette": [
+        "#315B78",
+        "#142D43",
+        "#6597B4",
+        "#C49D5B",
+        "#E6F2E8"
+      ],
+      "texture": "special_apam_napat",
+      "silhouette": "celestial_halo"
+    },
+    {
+      "id": "trita_aptya",
+      "title": "Trita Āptya",
+      "alignment": "divine",
+      "palette": [
+        "#496C86",
+        "#1D354B",
+        "#91B6C8",
+        "#BCA56A",
+        "#F0E9CE"
+      ],
+      "texture": "special_trita_aptya",
+      "silhouette": "celestial_halo"
+    },
+    {
+      "id": "ahi_budh_nya",
+      "title": "Ahi Budhnya",
+      "alignment": "divine",
+      "palette": [
+        "#274E50",
+        "#102D31",
+        "#528A82",
+        "#A68E56",
+        "#D7E2C9"
+      ],
+      "texture": "special_ahi_budh_nya",
+      "silhouette": "deep_guardian"
+    },
+    {
+      "id": "rbhus",
+      "title": "Ṛbhus",
+      "alignment": "divine",
+      "palette": [
+        "#6C563E",
+        "#30261E",
+        "#A48963",
+        "#D0AE64",
+        "#EFE0B9"
+      ],
+      "texture": "special_rbhus",
+      "silhouette": "craft_halo"
+    }
+  ]
+}

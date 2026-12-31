@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "ancientbuilders:civilization_site_end",
+  "step": "surface_structures"
+}

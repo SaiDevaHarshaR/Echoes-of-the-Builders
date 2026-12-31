@@ -1,0 +1,7 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_nether",
+  "spawners": [
+    { "type": "ancientbuilders:ancient_builder", "weight": 1, "minCount": 1, "maxCount": 1 }
+  ]
+}
