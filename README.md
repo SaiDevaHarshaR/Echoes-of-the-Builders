@@ -2,7 +2,7 @@
 
 **A living civilization mod for Minecraft Java Edition**
 
-Discover the last remnants of the Ancient Builders — the people who shaped the world long before you. Explore their ruins, meet the survivors who still walk the land, help their settlements endure, face the guardians that protect their secrets, and slowly uncover the mystery of their disappearance.
+Discover the last remnants of the Ancient Builders - the people who shaped the world long before you. Explore their ruins, meet the survivors who still walk the land, help their settlements endure, face the guardians that protect their secrets, and slowly uncover the mystery of their disappearance.
 
 > **Current status:** Source milestone `0.33.0`  
 > This is an active development package. A fully verified installable JAR and complete playable release are not yet available.
@@ -27,7 +27,7 @@ Discover the last remnants of the Ancient Builders — the people who shaped the
 ### Combat & Encounters
 - Guardian bosses with distinct combat profiles
 - Special named figures that can appear in your world:
-  - **Herobrine** — disposition changes based on your conduct
+  - **Herobrine** - disposition changes based on your conduct
   - **Pre-Herobrine**
   - **Entity 303**
   - **Notch**
@@ -101,4 +101,4 @@ Please keep spoilers about endings, hidden identities, and major plot points out
 
 ---
 
-*Echoes of the Builders* — the past is still alive.
+*Echoes of the Builders* - the past is still alive.
